@@ -1,0 +1,18 @@
+/* 共用：顏色、字、按鈕。大螢幕（ui.css）和手機（pad.css）都吃這一份 */
+:root {
+  --navy: #102449; --ink: #0a1733; --navy2: #1a3566; --cream: #fff8ea; --white: #fffdf7; --paper: #fff3dc;
+  --yel: #ffcf33; --yel-d: #c98f00; --gold: #ffc61a; --red: #ff5a4f; --red-d: #b8322a; --teal: #19c3b1; --sky: #4cc3ff; --grape: #8f6bff; --pink: #ff7eb6; --green: #57cc5a; --orange: #ff9838;
+  --zh: 'YLY', 'Chiron GoRound TC', 'PingFang TC', 'Noto Sans TC', 'Microsoft JhengHei', sans-serif;
+  --num: 'YLY Num', 'Lilita One', 'YLY', 'Chiron GoRound TC', Impact, sans-serif;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { height: 100%; overflow: hidden; background: var(--navy); color: var(--cream); font-family: var(--zh); font-weight: 600; -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+button { font: inherit; color: inherit; border: 0; background: none; cursor: pointer; -webkit-tap-highlight-color: transparent; }
+[hidden] { display: none !important; }
+b, strong { font-weight: 900; }
+i { font-style: normal; }
+.ic { display: inline-block; width: 1em; height: 1em; flex: none; line-height: 0; vertical-align: -.14em; } .ic svg { width: 100%; height: 100%; display: block; overflow: visible; }
+/* 大頭照：圓底是玩家色的淡色，圖比圓大一點（耳朵會凸出去） */
+.av { position: relative; display: inline-block; width: 1em; height: 1em; flex: none; border-radius: 50%; background: var(--ps, #cfe0ff); box-shadow: inset 0 0 0 .06em var(--pc, #3d8bff); line-height: 0; } .av svg { position: absolute; left: -9%; top: -13%; width: 118%; height: 118%; overflow: visible; }
+kbd { font: inherit; font-family: var(--num); display: inline-block; min-width: 1.5em; padding: 0 .35em; text-align: center; border-radius: .3em; background: var(--cream); color: var(--navy); box-shadow: 0 .14em 0 #c9bfa6; }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
